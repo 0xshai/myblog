@@ -180,10 +180,6 @@
     - name: Everything
       url: https://voidtools.com
       desc: Windows 文件秒搜
-    - name: Flow Launcher
-      url: https://flowlauncher.com
-      desc: Windows 快速启动工具
-      opensource: true
     - name: Scoop
       url: https://scoop.sh
       desc: Windows 命令行包管理器
