@@ -159,6 +159,16 @@
       url: https://github.com/julyx10/lap
       desc: 本地优先的开源相册管理工具，基于 Tauri + Rust，AI 搜索/人脸聚类/智能标签均在本地运行，无需上传云端，支持 60+ 图片/RAW/视频格式，适合十万级大库
       opensource: true
+- category: 音乐创作
+  icon: 🎵
+  items:
+    - name: BandLab
+      url: https://www.bandlab.com/
+      desc: 免费在线音乐工作站，浏览器和手机均可编曲录音，支持多人云端协作与无限项目存储
+    - name: LMMS
+      url: https://lmms.io/
+      desc: 开源跨平台编曲软件，内置合成器与采样器，支持 VST 插件，FL Studio 的免费替代
+      opensource: true
 - category: 设计
   icon: ✏️
   items:
