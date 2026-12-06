@@ -119,6 +119,9 @@
       url: https://github.com/huynhsontung/Screenbox
       desc: 基于 libVLC 的现代 Windows 视频播放器，界面简洁流畅，支持网络串流
       opensource: true
+    - name: Transub Player
+      url: https://github.com/dlsandy/Transub-Player
+      desc: Windows 播放器，边播边用本地 Whisper 生成字幕，支持中日韩英互译与双语切换
 - category: 图像处理
   icon: 🎨
   items:
@@ -155,6 +158,16 @@
     - name: Lap
       url: https://github.com/julyx10/lap
       desc: 本地优先的开源相册管理工具，基于 Tauri + Rust，AI 搜索/人脸聚类/智能标签均在本地运行，无需上传云端，支持 60+ 图片/RAW/视频格式，适合十万级大库
+      opensource: true
+- category: 摄影工具
+  icon: 📷
+  items:
+    - name: DOF Simulator
+      url: https://dofsimulator.net/en/
+      desc: 景深与背景虚化模拟器,支持多种相机镜头组合与散景效果预览
+    - name: Depth of Field Simulator
+      url: https://jherr.github.io/depth-of-field/
+      desc: 开源景深模拟器,可视化调整光圈焦距与距离
       opensource: true
 - category: 音乐创作
   icon: 🎵
