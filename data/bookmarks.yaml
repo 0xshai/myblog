@@ -58,9 +58,9 @@
 - category: 下载工具
   icon: ⬇️
   items:
-    - name: MotrixNext
-      url: https://motrix-next.pages.dev/#
-      desc: 全能下载管理器
+    - name: Rayburst
+      url: https://rayburst.pages.dev
+      desc: 原 Motrix Next,基于 Tauri 2 的开源下载管理器,支持 HTTP/BT/磁力/ED2K/HLS
       opensource: true
     - name: "yt-dlp"
       url: "https://github.com/yt-dlp/yt-dlp"
@@ -162,6 +162,9 @@
 - category: 摄影工具
   icon: 📷
   items:
+    - name: Blackmagic Camera
+      url: https://www.blackmagicdesign.com/products/blackmagiccamera
+      desc: Blackmagic 出品的免费手机专业摄像 App，支持手动曝光与高码率录制
     - name: DOF Simulator
       url: https://dofsimulator.net/en/
       desc: 景深与背景虚化模拟器,支持多种相机镜头组合与散景效果预览
