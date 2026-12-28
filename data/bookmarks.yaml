@@ -159,6 +159,10 @@
       url: https://github.com/julyx10/lap
       desc: 本地优先的开源相册管理工具，基于 Tauri + Rust，AI 搜索/人脸聚类/智能标签均在本地运行，无需上传云端，支持 60+ 图片/RAW/视频格式，适合十万级大库
       opensource: true
+    - name: Cutout
+      url: https://github.com/gserect-gif/cutout-app
+      desc: 开源离线 AI 抠图工具，支持批量处理，图片无需上传。
+      opensource: true
 - category: 摄影工具
   icon: 📷
   items:
