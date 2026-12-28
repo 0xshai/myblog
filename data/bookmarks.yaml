@@ -340,6 +340,14 @@
       url: https://www.wireshark.org/
       desc: 网络协议分析事实标准，跨平台抓包与深度协议解析，过滤语法强大，排障/安全分析/学习协议均适用
       opensource: true
+    - name: dev-sidecar
+      url: https://github.com/docmirror/dev-sidecar
+      desc: 开发者加速工具，改善 GitHub、npm 等访问速度，需注意根证书风险。
+      opensource: true
+    - name: Watt Toolkit
+      url: https://github.com/BeyondDimension/SteamTools
+      desc: 开源多功能工具箱，支持加速 GitHub 和 Steam 访问。
+      opensource: true
 - category: 免费域名
   icon: 🌏
   items:
