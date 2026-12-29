@@ -179,6 +179,10 @@
 - category: 音乐创作
   icon: 🎵
   items:
+    - name: Ultimate Music Studio
+      url: https://github.com/timoncool/YuE2-Studio
+      desc: 开源 AI 音乐生成工具，支持多种模型，需独立显卡或 Apple 芯片。
+      opensource: true
     - name: BandLab
       url: https://www.bandlab.com/
       desc: 免费在线音乐工作站，浏览器和手机均可编曲录音，支持多人云端协作与无限项目存储
